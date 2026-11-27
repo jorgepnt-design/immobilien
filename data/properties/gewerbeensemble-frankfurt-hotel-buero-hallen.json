@@ -3,7 +3,7 @@
   "slug": "gewerbeensemble-frankfurt-hotel-buero-hallen",
   "title": "Gewerbeensemble mit Hotel-/Bürogebäude und Hallen",
   "subtitle": "Geplante Beherbergung mit 20 Zimmern und Entwicklungsspielraum im Industriegebiet",
-  "teaser": "Mehrgeschossiges Büro-/Hotelgebäude mit ca. 880 m² Nutzfläche und zwei Hallen; Umnutzung zu 20 Gästezimmern dokumentiert.",
+  "teaser": "Vorderhaus mit ca. 1.050 m² Bürofläche auf sieben Geschossen, Zwischenbau mit ca. 360 m² und zwei Hallen mit ca. 450 und 260 m²; Umnutzung zu 20 Gästezimmern dokumentiert.",
   "status": "verfuegbar",
   "listedAt": "2026-11-19",
   "location": {
@@ -31,9 +31,9 @@
   },
   "areas": {
     "usable": {
-      "value": 880,
+      "value": 2120,
       "approx": true,
-      "note": "dokumentierte Büro-Nutzfläche im Bestand, ohne Hallen"
+      "note": "gesamt: Vorderhaus ca. 1.050 m², Zwischenbau ca. 360 m², große Halle ca. 450 m², kleine Halle ca. 260 m²"
     }
   },
   "units": {
@@ -49,22 +49,33 @@
   },
   "keyFacts": [
     {
-      "label": "Büro-Nutzfläche Bestand",
-      "value": "ca. 880 m²",
-      "evidence": "fakt",
-      "note": "vier Geschosse mit je rund 126 m² zuzüglich weiterer Ebenen"
+      "label": "Gesamtfläche",
+      "value": "ca. 2.120 m²",
+      "evidence": "anbieter",
+      "note": "Vorderhaus, Zwischenbau und zwei Hallen"
+    },
+    {
+      "label": "Bürofläche Vorderhaus",
+      "value": "ca. 1.050 m²",
+      "evidence": "anbieter",
+      "note": "7 Geschosse mit je ca. 157,30 m²"
+    },
+    {
+      "label": "Zwischenbau",
+      "value": "ca. 360 m² Büro und Lager",
+      "evidence": "anbieter"
+    },
+    {
+      "label": "Hallen",
+      "value": "ca. 450 m² und ca. 260 m²",
+      "evidence": "anbieter",
+      "note": "Zustand nicht dokumentiert"
     },
     {
       "label": "Geplante Zimmer",
       "value": "20 Zimmer für 30 Gäste",
       "evidence": "fakt",
       "note": "genehmigungsbezogen dokumentierter Planstand 2018"
-    },
-    {
-      "label": "Hallen",
-      "value": "2 laut Korrespondenz",
-      "evidence": "anbieter",
-      "note": "Flächen und Zustand nicht dokumentiert"
     },
     {
       "label": "Planungsrecht",
@@ -92,21 +103,21 @@
       "evidence": "anbieter"
     },
     {
-      "label": "Preis je m² Büro-Nutzfläche",
-      "value": "rund 3.640 €/m²",
+      "label": "Preis je m² Gesamtfläche",
+      "value": "rund 1.510 €/m²",
       "evidence": "berechnet",
-      "note": "3.200.000 € ÷ ca. 880 m²; Hallen und Grundstück nicht berücksichtigt"
+      "note": "3.200.000 € ÷ ca. 2.120 m²; Grundstück nicht berücksichtigt"
     }
   ],
   "description": [
     "Im Mittelpunkt steht ein mehrgeschossiges Büro- und Hotelgebäude, für das eine Nutzungsänderung zum Beherbergungsbetrieb geplant und genehmigungsbezogen dokumentiert ist: zwanzig Zimmer für dreißig Gäste, zehn Einzel- und zehn Doppelzimmer. Die Planblätter sind als Bestandteil eines Bescheides gestempelt.",
-    "Die dokumentierte Büro-Nutzfläche im Bestand beträgt rund 880 m². Jedes Gästezimmer erhält Dusche, WC und Handwaschbecken; im Kellergeschoss sind Frühstücks- und Aufenthaltsräume vorgesehen, im obersten Geschoss Abstellräume und ein Verwaltungsbüro. In den Grundrissen ist ein Aufzug eingezeichnet; Barrierefreiheit ist laut Baubeschreibung nicht gegeben.",
-    "Zum Angebot gehören laut jüngster Korrespondenz zwei Hallen. Die Genehmigungsunterlagen konzentrieren sich auf das Hauptgebäude; belastbare Angaben zu den Hallen sind vor einem Erwerb zu erheben."
+    "Das Vorderhaus bietet rund 1.050 m² Bürofläche auf sieben Geschossen mit je ca. 157,30 m². Jedes Gästezimmer erhält Dusche, WC und Handwaschbecken; im Kellergeschoss sind Frühstücks- und Aufenthaltsräume vorgesehen, im obersten Geschoss Abstellräume und ein Verwaltungsbüro. In den Grundrissen ist ein Aufzug eingezeichnet; Barrierefreiheit ist laut Baubeschreibung nicht gegeben.",
+    "Dazu gehören ein Zwischenbau mit Büro- und Lagerflächen von ca. 360 m² sowie zwei Hallen mit ca. 450 m² und ca. 260 m²; insgesamt umfasst das Ensemble rund 2.120 m². Die Genehmigungsunterlagen konzentrieren sich auf das Hauptgebäude; Zustand, lichte Höhen und Torabmessungen der Hallen sind vor einem Erwerb zu erheben."
   ],
   "highlights": [
     "Genehmigungsbezogen dokumentierte Umnutzung zu 20 Gästezimmern",
-    "Ca. 880 m² Büro-Nutzfläche im Hauptgebäude",
-    "Zwei Hallen als eigenständig vermarktbare Flächen",
+    "Ca. 2.120 m² Gesamtfläche: Vorderhaus, Zwischenbau und zwei Hallen",
+    "Zwei Hallen mit ca. 450 m² und ca. 260 m²",
     "Industriegebiet mit hoher zulässiger Dichte (GRZ 0,8 · GFZ 2,4 · BMZ 9,0)",
     "Stellplatznachweis ohne Mehrbedarf"
   ],
@@ -131,19 +142,34 @@
     "title": "Flächen",
     "rows": [
       {
-        "name": "Büro-/Hotelgebäude",
-        "use": "Büro-Nutzfläche Bestand",
-        "area": "ca. 880 m²"
+        "name": "Vorderhaus",
+        "use": "Büro",
+        "area": "ca. 1.050 m²"
       },
       {
-        "name": "Regelgeschoss",
-        "use": "vier annähernd gleich große Geschosse",
-        "area": "je rund 126 m²"
+        "name": "Regelgeschoss Vorderhaus",
+        "use": "7 Geschosse",
+        "area": "je ca. 157,30 m²"
       },
       {
-        "name": "Hallen",
-        "use": "zwei laut Korrespondenz",
-        "area": "nicht angegeben"
+        "name": "Zwischenbau",
+        "use": "Büro und Lager",
+        "area": "ca. 360 m²"
+      },
+      {
+        "name": "Große Halle",
+        "use": "Halle",
+        "area": "ca. 450 m²"
+      },
+      {
+        "name": "Kleine Halle",
+        "use": "Halle",
+        "area": "ca. 260 m²"
+      },
+      {
+        "name": "Gesamt",
+        "use": "",
+        "area": "ca. 2.120 m²"
       },
       {
         "name": "Grundstück",
@@ -151,7 +177,7 @@
         "area": "nicht angegeben"
       }
     ],
-    "note": "Hallenflächen, lichte Höhen, Torabmessungen und die Grundstücksgröße sind in den Unterlagen nicht enthalten."
+    "note": "Lichte Höhen, Torabmessungen und die Grundstücksgröße sind in den Unterlagen nicht enthalten."
   },
   "planning": [
     {
@@ -194,7 +220,8 @@
   ],
   "dataNotes": [
     "Zimmerzahl: 20 laut Baubeschreibung, 18 laut Prüfvermerk – Klärung erforderlich.",
-    "Anzahl, Flächen und Zustand der Hallen sind nicht dokumentiert.",
+    "Der Zustand der Hallen ist nicht dokumentiert.",
+    "Die Genehmigungsunterlagen von 2018 nennen ca. 880 m² Büro-Nutzfläche; die aktuelle Anbieterangabe für das Vorderhaus lautet ca. 1.050 m².",
     "Grundstücksgröße, Mietverträge, Energieausweis sowie Grundbuch-, Baulasten- und Altlastenstand fehlen.",
     "Erträge sind nicht angegeben; eine Rendite wird nicht ausgewiesen.",
     "Fotos des Objekts sind im Exposé nicht enthalten; gezeigt wird ein Grundriss."
