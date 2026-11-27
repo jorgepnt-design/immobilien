@@ -25,7 +25,7 @@
   "type": "gewerbe",
   "investmentType": "bestand",
   "price": {
-    "amount": 3600000,
+    "amount": 3200000,
     "currency": "EUR",
     "mode": "festpreis"
   },
@@ -93,9 +93,9 @@
     },
     {
       "label": "Preis je m² Büro-Nutzfläche",
-      "value": "rund 4.090 €/m²",
+      "value": "rund 3.640 €/m²",
       "evidence": "berechnet",
-      "note": "3.600.000 € ÷ ca. 880 m²; Hallen und Grundstück nicht berücksichtigt"
+      "note": "3.200.000 € ÷ ca. 880 m²; Hallen und Grundstück nicht berücksichtigt"
     }
   ],
   "description": [
